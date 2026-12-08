@@ -4,21 +4,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Kishore S | Data Analyst Portfolio</title>
-<meta name="description" content="Kishore S - Aspiring Data Analyst Portfolio">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-
 :root {
   --bg: #070b19;
-  --panel: #111b31;
+  --card: #111b31;
   --cyan: #67e8f9;
   --blue: #38bdf8;
   --purple: #a78bfa;
-  --text: #f8fafc;
-  --muted: #aab8ce;
+  --white: #f8fafc;
+  --muted: #a8b3c7;
 }
 
 * {
@@ -31,348 +30,381 @@
 body {
   font-family: 'Inter', sans-serif;
   background: var(--bg);
-  color: var(--text);
+  color: var(--white);
   line-height: 1.7;
-  overflow-x: hidden;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at 10% 15%, #0891b333, transparent 35%),
-    radial-gradient(ellipse at 90% 30%, #7c3aed30, transparent 40%),
-    radial-gradient(ellipse at 50% 90%, #2563eb22, transparent 45%);
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
-a { text-decoration: none; }
+.container {
+  width: 88%;
+  max-width: 1150px;
+  margin: auto;
+}
 
 nav {
   position: sticky;
   top: 0;
   z-index: 100;
-  padding: 18px 8%;
+  background: rgba(7, 11, 25, 0.92);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(103,232,249,0.12);
+}
+
+.nav-content {
+  min-height: 75px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #080d1bed;
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid #67e8f922;
+  gap: 20px;
 }
 
 .logo {
-  font-size: 24px;
-  font-weight: 900;
-  background: linear-gradient(90deg,var(--cyan),var(--purple));
-  -webkit-background-clip: text;
-  color: transparent;
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--cyan);
 }
 
-nav .links {
+.nav-links {
   display: flex;
+  gap: 25px;
   flex-wrap: wrap;
-  gap: 22px;
 }
 
-nav a {
-  color: #cbd5e1;
+.nav-links a {
+  color: var(--muted);
   font-size: 13px;
-  transition: .3s;
+  transition: 0.3s;
 }
 
-nav a:hover { color: var(--cyan); }
+.nav-links a:hover {
+  color: var(--cyan);
+}
 
 .hero {
-  min-height: 680px;
-  padding: 90px 10%;
-  display: grid;
-  grid-template-columns: 1.3fr .7fr;
+  min-height: 88vh;
+  display: flex;
   align-items: center;
-  gap: 40px;
+  padding: 75px 0;
+  background:
+    radial-gradient(circle at 15% 25%, #172554 0, transparent 35%),
+    radial-gradient(circle at 90% 80%, #312e81 0, transparent 35%);
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  align-items: center;
+  gap: 60px;
 }
 
 .tag {
   display: inline-block;
   color: var(--cyan);
-  border: 1px solid #67e8f944;
-  background: #164e6333;
-  padding: 7px 15px;
+  border: 1px solid rgba(103,232,249,0.35);
+  background: rgba(103,232,249,0.08);
+  padding: 8px 16px;
   border-radius: 30px;
-  font-size: 11px;
-  letter-spacing: 2px;
-  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 22px;
 }
 
 .hero h1 {
-  font-size: clamp(42px,6vw,72px);
+  font-size: clamp(38px, 6vw, 65px);
   line-height: 1.15;
-  margin: 24px 0 15px;
+  margin-bottom: 15px;
 }
 
 .gradient-text {
-  background: linear-gradient(100deg,#fff,#67e8f9,#a78bfa);
+  background: linear-gradient(90deg, var(--cyan), var(--blue), var(--purple));
   -webkit-background-clip: text;
   color: transparent;
 }
 
 .hero h2 {
-  font-size: 25px;
-  color: #c4b5fd;
-  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 20px;
 }
 
 .hero p {
   color: var(--muted);
-  max-width: 600px;
+  max-width: 620px;
+  margin-bottom: 28px;
 }
 
 .buttons {
   display: flex;
+  gap: 15px;
   flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 30px;
 }
 
 .btn {
   display: inline-block;
-  padding: 13px 23px;
+  padding: 12px 24px;
   border-radius: 9px;
-  color: white;
-  font-size: 13px;
   font-weight: 700;
-  background: linear-gradient(110deg,#0284c7,#6366f1,#9333ea);
-  background-size: 200%;
-  box-shadow: 0 5px 25px #6366f155;
-  transition: .35s;
+  font-size: 14px;
+  transition: 0.3s;
 }
 
-.btn:hover {
-  transform: translateY(-5px);
-  background-position: right;
-  box-shadow: 0 10px 35px #8b5cf688;
+.btn-primary {
+  color: #07111f;
+  background: linear-gradient(90deg, var(--cyan), var(--blue));
 }
 
 .btn-outline {
-  background: transparent;
   border: 1px solid var(--cyan);
-  box-shadow: none;
+  color: var(--cyan);
 }
 
-.profile {
-  width: min(290px,100%);
-  aspect-ratio: 1;
-  margin: auto;
-  padding: 7px;
-  border-radius: 50%;
-  background: linear-gradient(135deg,var(--cyan),var(--purple),#2563eb);
-  box-shadow: 0 0 45px #38bdf855;
-  animation: float 4s ease-in-out infinite;
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(56,189,248,0.2);
 }
 
-.profile img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-  background: #15243a;
-}
-
-.profile-placeholder {
-  width: 100%;
-  height: 100%;
+.photo-wrap {
   display: flex;
   justify-content: center;
-  align-items: center;
-  text-align: center;
-  border-radius: 50%;
-  background: #15243a;
-  color: var(--cyan);
-  font-size: 15px;
+}
+
+.profile-photo {
+  width: 320px;
+  height: 390px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 28px;
+  border: 3px solid var(--cyan);
+  box-shadow: 0 0 45px rgba(56,189,248,0.25);
+  animation: float 4s ease-in-out infinite;
 }
 
 @keyframes float {
   0%,100% { transform: translateY(0); }
-  50% { transform: translateY(-13px); }
+  50% { transform: translateY(-12px); }
 }
 
 section {
-  padding: 85px 9%;
-}
-
-.section-label {
-  color: var(--cyan);
-  font-size: 11px;
-  letter-spacing: 4px;
-  font-weight: 800;
+  padding: 85px 0;
 }
 
 .section-title {
-  font-size: 35px;
-  margin: 10px 0 30px;
-}
-
-.about-text {
-  color: var(--muted);
-  max-width: 850px;
-}
-
-.stats {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
-  gap: 18px;
-  margin-top: 35px;
-}
-
-.stat {
-  padding: 22px;
   text-align: center;
-  background: #111b31;
-  border: 1px solid #334155;
-  border-radius: 13px;
+  margin-bottom: 45px;
 }
 
-.stat h3 {
-  color: var(--cyan);
-  font-size: 27px;
+.section-title h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
 }
 
-.stat p {
+.section-title p {
   color: var(--muted);
-  font-size: 12px;
 }
 
-#skills {
-  background: linear-gradient(120deg,#0b1428,#11132a);
+.about-box {
+  background: var(--card);
+  padding: 35px;
+  border: 1px solid rgba(103,232,249,0.13);
+  border-radius: 18px;
 }
 
-.skills,.projects,.certificates {
+.about-box p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.skill-card {
+  background: var(--card);
+  border: 1px solid rgba(103,232,249,0.12);
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.certificate-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--cyan);
+  box-shadow: 0 12px 30px rgba(56,189,248,0.12);
+}
+
+.skill-card h3 {
+  color: var(--cyan);
+  margin-bottom: 12px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 22px;
 }
 
-.card {
-  position: relative;
-  overflow: hidden;
-  padding: 26px;
-  border-radius: 16px;
-  background: linear-gradient(145deg,#182640,#101729);
-  border: 1px solid #64748b44;
-  transition: .35s;
+.project-card {
+  background: var(--card);
+  padding: 28px;
+  border-radius: 17px;
+  border: 1px solid rgba(103,232,249,0.13);
+  transition: 0.3s;
 }
 
-.card:hover {
-  transform: translateY(-8px);
-  border-color: var(--cyan);
-  box-shadow: 0 15px 35px #38bdf833;
-}
-
-.card h3 {
+.project-card h3 {
   color: var(--cyan);
-  font-size: 19px;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
-.card p {
+.project-card p {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
+  margin-bottom: 13px;
 }
 
-.tool {
-  display: inline-block;
-  margin: 12px 4px 0 0;
-  padding: 5px 12px;
-  border-radius: 25px;
-  color: #a5f3fc;
-  background: #164e634d;
-  border: 1px solid #67e8f933;
-  font-size: 11px;
+.project-card strong {
+  color: var(--white);
 }
 
-#projects {
-  background:
-    radial-gradient(ellipse at 80% 20%,#312e8140,transparent 40%),
-    #080d1b;
-}
-
-.project-number {
+.tech {
   color: var(--purple);
-  font-size: 32px;
-  font-weight: 900;
+  font-size: 13px;
+  margin-top: 12px;
 }
 
 .project-link {
   display: inline-block;
-  margin-top: 17px;
   color: var(--cyan);
   font-size: 13px;
-  font-weight: 700;
+  margin-top: 15px;
+  border-bottom: 1px solid var(--cyan);
 }
 
-#certificates {
-  background: linear-gradient(120deg,#11152b,#0a1729);
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
 }
 
-.certificate-icon {
-  font-size: 28px;
-  margin-bottom: 10px;
+.certificate-card {
+  background: var(--card);
+  border: 1px solid rgba(103,232,249,0.12);
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.3s;
 }
 
-#contact {
-  text-align: center;
-  background: radial-gradient(ellipse at center,#312e8155,transparent 70%);
+.certificate-card h3 {
+  color: var(--cyan);
+  margin-bottom: 8px;
 }
 
-#contact p {
+.certificate-card p {
   color: var(--muted);
-  margin-bottom: 12px;
+  font-size: 14px;
 }
 
-#contact .buttons {
+.contact-box {
+  text-align: center;
+  background: linear-gradient(130deg, #111b31, #1e1b4b);
+  border: 1px solid rgba(103,232,249,0.2);
+  padding: 45px 25px;
+  border-radius: 20px;
+}
+
+.contact-box p {
+  color: var(--muted);
+  margin: 15px auto 25px;
+  max-width: 600px;
+}
+
+.social-links {
+  display: flex;
   justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
 footer {
   text-align: center;
   padding: 25px;
-  color: #94a3b8;
-  background: #050914;
-  border-top: 1px solid #334155;
-  font-size: 12px;
+  color: var(--muted);
+  border-top: 1px solid rgba(103,232,249,0.1);
+  font-size: 13px;
 }
 
 .reveal {
-  animation: appear 1s ease both;
+  opacity: 0;
+  transform: translateY(25px);
+  transition: 0.8s ease;
 }
 
-@keyframes appear {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-@media(max-width:800px) {
-  .hero {
+@media(max-width: 800px) {
+  .hero-content {
     grid-template-columns: 1fr;
     text-align: center;
-    padding: 70px 7%;
   }
 
-  .hero p { margin: auto; }
-  .buttons { justify-content: center; }
-  .profile { max-width: 220px; }
-  nav { flex-direction: column; gap: 13px; }
-  nav .links { justify-content: center; gap: 12px; }
-  section { padding: 65px 7%; }
-  .section-title { font-size: 29px; }
+  .hero p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .profile-photo {
+    width: 260px;
+    height: 320px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-content {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 14px;
+  }
 }
 
-@media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
-    animation: none !important;
-    transition: none !important;
+@media(max-width: 550px) {
+  .skills-grid,
+  .projects-grid,
+  .certificates-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .container {
+    width: 90%;
   }
 }
 </style>
@@ -381,245 +413,287 @@ footer {
 <body>
 
 <nav>
-  <div class="logo">KISHORE S.</div>
-  <div class="links">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#certificates">Certificates</a>
-    <a href="#contact">Contact</a>
+  <div class="container nav-content">
+    <a href="#home" class="logo">KISHORE<span>.</span></a>
+
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
   </div>
 </nav>
 
-<header class="hero" id="home">
-  <div class="reveal">
-    <span class="tag">WELCOME TO MY PORTFOLIO</span>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-content">
 
-    <h1>Hi, I'm <span class="gradient-text">Kishore S.</span></h1>
+    <div>
+      <span class="tag">AVAILABLE FOR DATA ANALYST OPPORTUNITIES</span>
 
-    <h2>Aspiring Data Analyst</h2>
+      <h1>Hi, I'm <span class="gradient-text">Kishore S</span></h1>
 
-    <p>
-      B.E. Computer Science Engineering Student | 2027 Batch.
-      Passionate about exploring data, discovering insights
-      and presenting information through meaningful dashboards.
-    </p>
+      <h2>Aspiring Data Analyst</h2>
 
-    <div class="buttons">
-      <a href="#projects" class="btn">Explore Projects ↗</a>
-      <a href="https://www.linkedin.com/in/kishore-s-249879356/"
-         target="_blank" rel="noopener" class="btn btn-outline">
-         LinkedIn Profile
-      </a>
+      <p>
+        I am a final-year B.E. Computer Science and Engineering student
+        passionate about transforming raw data into meaningful insights.
+        I work with Python, SQL, Excel and Power BI to explore data,
+        build dashboards and solve business problems.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
     </div>
-  </div>
 
-  <div class="profile">
-    <!-- Add your photo as profile.jpg in the repository -->
-    <div class="profile-placeholder">
-      YOUR PHOTO<br>ADD profile.jpg
+    <div class="photo-wrap">
+      <img src="profile.webp" alt="Kishore S" class="profile-photo">
     </div>
-  </div>
-</header>
 
+  </div>
+</section>
+
+<!-- ABOUT -->
 <section id="about">
-  <div class="section-label">INTRODUCTION</div>
-  <h2 class="section-title">About Me</h2>
-
-  <p class="about-text">
-    I am a final-year B.E. Computer Science Engineering
-    student at RVS School of Engineering and Technology.
-    I am interested in Data Analytics and Business Intelligence.
-    Through projects and internship activities, I have been
-    learning data cleaning, SQL, Python, Excel and Power BI.
-    I am continuously improving my technical skills and
-    looking for opportunities to grow as a Data Analyst.
-  </p>
-
-  <div class="stats">
-    <div class="stat">
-      <h3>2027</h3>
-      <p>Graduation Year</p>
+  <div class="container reveal">
+    <div class="section-title">
+      <h2>About <span class="gradient-text">Me</span></h2>
+      <p>Get to know me</p>
     </div>
-    <div class="stat">
-      <h3>8.7</h3>
-      <p>CGPA</p>
-    </div>
-    <div class="stat">
-      <h3>4</h3>
-      <p>Core Analytics Tools</p>
+
+    <div class="about-box">
+      <p>
+        Hello! I'm Kishore S, a final-year B.E. Computer Science and
+        Engineering student at RVS School of Engineering and Technology.
+      </p>
+
+      <p>
+        I am interested in Data Analytics and Business Intelligence.
+        I have worked on projects involving data cleaning, exploratory
+        data analysis, SQL queries, data visualization and interactive
+        Power BI dashboards.
+      </p>
+
+      <p>
+        My goal is to begin my career as a Data Analyst, continuously
+        improve my analytical skills and contribute to data-driven
+        business decisions.
+      </p>
+
+      <p><strong>Education:</strong> B.E. Computer Science and Engineering</p>
+      <p><strong>Graduation:</strong> 2027</p>
+      <p><strong>CGPA:</strong> 8.7</p>
     </div>
   </div>
 </section>
 
+<!-- SKILLS -->
 <section id="skills">
-  <div class="section-label">MY EXPERTISE</div>
-  <h2 class="section-title">Technical Skills</h2>
-
-  <div class="skills">
-    <div class="card">
-      <h3>🐍 Python</h3>
-      <p>Data analysis, Pandas and data cleaning.</p>
-      <span class="tool">Python</span>
-      <span class="tool">Pandas</span>
+  <div class="container reveal">
+    <div class="section-title">
+      <h2>Technical <span class="gradient-text">Skills</span></h2>
+      <p>Tools and technologies I work with</p>
     </div>
 
-    <div class="card">
-      <h3>🗄️ SQL</h3>
-      <p>Database queries and data management.</p>
-      <span class="tool">MySQL</span>
-      <span class="tool">Joins</span>
-    </div>
+    <div class="skills-grid">
 
-    <div class="card">
-      <h3>📊 Power BI</h3>
-      <p>Dashboards, data modeling and DAX.</p>
-      <span class="tool">Power BI</span>
-      <span class="tool">DAX</span>
-    </div>
+      <div class="skill-card">
+        <h3>Python</h3>
+        <p>Data analysis, Pandas, data cleaning and exploration.</p>
+      </div>
 
-    <div class="card">
-      <h3>📈 Excel</h3>
-      <p>Data cleaning, pivot tables and reporting.</p>
-      <span class="tool">Excel</span>
-      <span class="tool">Pivot Tables</span>
+      <div class="skill-card">
+        <h3>SQL</h3>
+        <p>Queries, filtering, joins, aggregation and data analysis.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Power BI</h3>
+        <p>Interactive dashboards, DAX, KPIs and data visualization.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Microsoft Excel</h3>
+        <p>Data cleaning, formulas, pivot tables and reporting.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Data Analytics</h3>
+        <p>Exploratory analysis, business insights and reporting.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Data Visualization</h3>
+        <p>Charts, reports and communicating insights effectively.</p>
+      </div>
+
     </div>
   </div>
 </section>
 
+<!-- PROJECTS -->
 <section id="projects">
-  <div class="section-label">MY WORK</div>
-  <h2 class="section-title">Featured Projects</h2>
+  <div class="container reveal">
 
-  <div class="projects">
-
-    <div class="card">
-      <div class="project-number">01</div>
-      <h3>Superstore Sales Analysis</h3>
-      <p>Analyzed 9,994 sales records to understand
-      sales, profit and regional performance.</p>
-      <span class="tool">Python</span>
-      <span class="tool">Power BI</span>
-      <a class="project-link"
-         href="https://github.com/kishoremayandi2005-droid"
-         target="_blank">View GitHub ↗</a>
+    <div class="section-title">
+      <h2>My <span class="gradient-text">Projects</span></h2>
+      <p>Practical projects in Data Analytics and Business Intelligence</p>
     </div>
 
-    <div class="card">
-      <div class="project-number">02</div>
-      <h3>E-Commerce Analysis</h3>
-      <p>Explored online retail transactions,
-      revenue trends and customer segments.</p>
-      <span class="tool">Python</span>
-      <span class="tool">SQL</span>
-      <a class="project-link"
-         href="https://github.com/kishoremayandi2005-droid"
-         target="_blank">View GitHub ↗</a>
-    </div>
+    <div class="projects-grid">
 
-    <div class="card">
-      <div class="project-number">03</div>
-      <h3>Telecom Customer Churn</h3>
-      <p>Analyzed 7,043 customer records
-      to understand customer churn patterns.</p>
-      <span class="tool">Python</span>
-      <span class="tool">Analytics</span>
-      <a class="project-link"
-         href="https://github.com/kishoremayandi2005-droid"
-         target="_blank">View GitHub ↗</a>
-    </div>
+      <div class="project-card">
+        <h3>01. Superstore Sales Analysis</h3>
+        <p><strong>Problem:</strong> Understand sales and profit performance across products, customers and regions.</p>
+        <p><strong>Built:</strong> Analyzed 9,994 records and identified sales and profitability patterns.</p>
+        <p><strong>Result:</strong> Total sales of $2.29M and profit of $286.4K.</p>
+        <div class="tech">Python | Pandas | Excel | Data Visualization</div>
+        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+      </div>
 
-    <div class="card">
-      <div class="project-number">04</div>
-      <h3>Netflix Data Analysis</h3>
-      <p>Explored Netflix titles and analyzed
-      content-related information.</p>
-      <span class="tool">Python</span>
-      <span class="tool">Pandas</span>
-      <a class="project-link"
-         href="https://github.com/kishoremayandi2005-droid"
-         target="_blank">View GitHub ↗</a>
-    </div>
+      <div class="project-card">
+        <h3>02. E-Commerce Sales Analysis</h3>
+        <p><strong>Problem:</strong> Understand online retail sales, revenue and customer patterns.</p>
+        <p><strong>Built:</strong> Analyzed transaction data and explored customer and product performance.</p>
+        <p><strong>Result:</strong> Identified approximately £9.75M in revenue.</p>
+        <div class="tech">Python | Pandas | Data Analysis</div>
+        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+      </div>
 
-    <div class="card">
-      <div class="project-number">05</div>
-      <h3>Financial Variance Analysis</h3>
-      <p>Analyzed sales, profit, discounts
-      and financial performance.</p>
-      <span class="tool">Power BI</span>
-      <span class="tool">Excel</span>
-      <a class="project-link"
-         href="https://github.com/kishoremayandi2005-droid"
-         target="_blank">View GitHub ↗</a>
-    </div>
+      <div class="project-card">
+        <h3>03. Telecom Customer Churn Analysis</h3>
+        <p><strong>Problem:</strong> Understand customer churn and identify customer retention patterns.</p>
+        <p><strong>Built:</strong> Analyzed 7,043 customer records and explored churn indicators.</p>
+        <p><strong>Result:</strong> Observed a churn rate of 26.54%.</p>
+        <div class="tech">Python | Pandas | Data Visualization</div>
+        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+      </div>
 
-    <div class="card">
-      <div class="project-number">06</div>
-      <h3>HR Analytics</h3>
-      <p>Created an HR analytics dashboard
-      using data modeling and DAX.</p>
-      <span class="tool">Power BI</span>
-      <span class="tool">DAX</span>
-      <a class="project-link"
-         href="https://github.com/kishoremayandi2005-droid"
-         target="_blank">View GitHub ↗</a>
-    </div>
+      <div class="project-card">
+        <h3>04. Netflix Data Analysis</h3>
+        <p><strong>Problem:</strong> Explore the Netflix content catalogue and its characteristics.</p>
+        <p><strong>Built:</strong> Analyzed 8,807 records and examined content trends and missing values.</p>
+        <p><strong>Result:</strong> Identified content distribution patterns and data quality issues.</p>
+        <div class="tech">Python | Pandas | EDA</div>
+        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+      </div>
 
+      <div class="project-card">
+        <h3>05. Financial Statement Variance Analysis</h3>
+        <p><strong>Problem:</strong> Understand financial performance using business data.</p>
+        <p><strong>Built:</strong> Analyzed financial metrics including sales, profit, discounts and cost of goods sold.</p>
+        <p><strong>Result:</strong> Created a structured financial analysis project.</p>
+        <div class="tech">Power BI | Excel | Data Analysis</div>
+        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+      </div>
+
+      <div class="project-card">
+        <h3>06. HR Analytics Dashboard</h3>
+        <p><strong>Problem:</strong> Make employee-related information easier to understand.</p>
+        <p><strong>Built:</strong> Created an interactive dashboard with KPI cards and DAX measures.</p>
+        <p><strong>Result:</strong> Presented HR metrics through data visualization.</p>
+        <div class="tech">Power BI | DAX | Data Visualization</div>
+        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+      </div>
+
+    </div>
   </div>
 </section>
 
+<!-- CERTIFICATES -->
 <section id="certificates">
-  <div class="section-label">MY LEARNING JOURNEY</div>
-  <h2 class="section-title">Certificates & Training</h2>
+  <div class="container reveal">
 
-  <div class="certificates">
-    <div class="card">
-      <div class="certificate-icon">🏆</div>
-      <h3>Data Analytics Professional Certificate</h3>
-      <p>Unified Mentor | December 2026</p>
+    <div class="section-title">
+      <h2>Certificates & <span class="gradient-text">Internships</span></h2>
+      <p>Learning and practical experience</p>
     </div>
 
-    <div class="card">
-      <div class="certificate-icon">📊</div>
-      <h3>Data Analytics Internship</h3>
-      <p>Datheon</p>
-    </div>
+    <div class="certificates-grid">
 
-    <div class="card">
-      <div class="certificate-icon">🎓</div>
-      <h3>Power BI Master Class</h3>
-      <p>NOVI TECH | 21 Days</p>
-    </div>
+      <div class="certificate-card">
+        <h3>Data Analytics Internship</h3>
+        <p>Datheon | Internship Completion</p>
+      </div>
 
-    <div class="card">
-      <div class="certificate-icon">💻</div>
-      <h3>Node.js & REST API</h3>
-      <p>IBM Learning</p>
+      <div class="certificate-card">
+        <h3>Power BI Master Class</h3>
+        <p>NOVI TECH | 21 Days</p>
+      </div>
+
+      <div class="certificate-card">
+        <h3>Node.js & REST API</h3>
+        <p>IBM Learning</p>
+      </div>
+
+      <div class="certificate-card">
+        <h3>Data Analysis & Forensic Technology</h3>
+        <p>Deloitte | Forage Virtual Experience</p>
+      </div>
+
+      <div class="certificate-card">
+        <h3>Python Programming</h3>
+        <p>Python Language Certificate</p>
+      </div>
+
+      <div class="certificate-card">
+        <h3>C & C++ Programming</h3>
+        <p>Programming Language Certificates</p>
+      </div>
+
     </div>
   </div>
 </section>
 
+<!-- CONTACT -->
 <section id="contact">
-  <div class="section-label">LET'S CONNECT</div>
-  <h2 class="section-title">Have an Opportunity?</h2>
+  <div class="container reveal">
 
-  <p>I am interested in Data Analyst fresher and internship opportunities.</p>
+    <div class="contact-box">
+      <h2>Let's <span class="gradient-text">Connect!</span></h2>
 
-  <div class="buttons">
-    <a class="btn"
-       href="https://www.linkedin.com/in/kishore-s-249879356/"
-       target="_blank" rel="noopener">LinkedIn ↗</a>
+      <p>
+        I am interested in Data Analyst fresher roles and internship
+        opportunities. Feel free to connect with me professionally.
+      </p>
 
-    <a class="btn btn-outline"
-       href="https://github.com/kishoremayandi2005-droid"
-       target="_blank" rel="noopener">GitHub ↗</a>
+      <div class="social-links">
+        <a class="btn btn-primary"
+           href="https://www.linkedin.com/in/kishore-s-249879356/"
+           target="_blank">LinkedIn</a>
+
+        <a class="btn btn-outline"
+           href="https://github.com/kishoremayandi2005-droid"
+           target="_blank">GitHub</a>
+      </div>
+    </div>
+
   </div>
 </section>
 
 <footer>
-  © 2026 Kishore S | Data Analyst Portfolio
+  <p>© 2026 Kishore S | Data Analyst Portfolio</p>
+  <p>Designed with passion for Data Analytics</p>
 </footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
+});
+</script>
 
 </body>
 </html>
