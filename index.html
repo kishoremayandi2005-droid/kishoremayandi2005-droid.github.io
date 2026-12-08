@@ -4,7 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Kishore S | Data Analyst Portfolio</title>
+<meta name="description" content="Kishore S - Aspiring Data Analyst Portfolio. Python, SQL, Excel and Power BI projects.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -45,11 +47,13 @@ a {
   margin: auto;
 }
 
+/* NAVIGATION */
+
 nav {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(7, 11, 25, 0.92);
+  background: rgba(7, 11, 25, 0.94);
   backdrop-filter: blur(15px);
   border-bottom: 1px solid rgba(103,232,249,0.12);
 }
@@ -63,14 +67,14 @@ nav {
 }
 
 .logo {
-  font-size: 23px;
+  font-size: 24px;
   font-weight: 800;
   color: var(--cyan);
 }
 
 .nav-links {
   display: flex;
-  gap: 25px;
+  gap: 22px;
   flex-wrap: wrap;
 }
 
@@ -83,6 +87,8 @@ nav {
 .nav-links a:hover {
   color: var(--cyan);
 }
+
+/* HERO */
 
 .hero {
   min-height: 88vh;
@@ -108,7 +114,7 @@ nav {
   background: rgba(103,232,249,0.08);
   padding: 8px 16px;
   border-radius: 30px;
-  font-size: 13px;
+  font-size: 12px;
   margin-bottom: 22px;
 }
 
@@ -121,6 +127,7 @@ nav {
 .gradient-text {
   background: linear-gradient(90deg, var(--cyan), var(--blue), var(--purple));
   -webkit-background-clip: text;
+  background-clip: text;
   color: transparent;
 }
 
@@ -167,12 +174,16 @@ nav {
   box-shadow: 0 8px 25px rgba(56,189,248,0.2);
 }
 
+/* PROFILE PHOTO */
+
 .photo-wrap {
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 .profile-photo {
+  display: block;
   width: 320px;
   height: 390px;
   object-fit: cover;
@@ -184,9 +195,15 @@ nav {
 }
 
 @keyframes float {
-  0%,100% { transform: translateY(0); }
-  50% { transform: translateY(-12px); }
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
 }
+
+/* COMMON SECTIONS */
 
 section {
   padding: 85px 0;
@@ -206,6 +223,8 @@ section {
   color: var(--muted);
 }
 
+/* ABOUT */
+
 .about-box {
   background: var(--card);
   padding: 35px;
@@ -217,6 +236,8 @@ section {
   color: var(--muted);
   margin-bottom: 15px;
 }
+
+/* SKILLS */
 
 .skills-grid {
   display: grid;
@@ -249,6 +270,8 @@ section {
   color: var(--muted);
   font-size: 14px;
 }
+
+/* PROJECTS */
 
 .projects-grid {
   display: grid;
@@ -293,6 +316,8 @@ section {
   border-bottom: 1px solid var(--cyan);
 }
 
+/* CERTIFICATES */
+
 .certificates-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -317,6 +342,8 @@ section {
   font-size: 14px;
 }
 
+/* CONTACT */
+
 .contact-box {
   text-align: center;
   background: linear-gradient(130deg, #111b31, #1e1b4b);
@@ -338,6 +365,8 @@ section {
   flex-wrap: wrap;
 }
 
+/* FOOTER */
+
 footer {
   text-align: center;
   padding: 25px;
@@ -345,6 +374,8 @@ footer {
   border-top: 1px solid rgba(103,232,249,0.1);
   font-size: 13px;
 }
+
+/* SCROLL ANIMATION */
 
 .reveal {
   opacity: 0;
@@ -356,6 +387,8 @@ footer {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* MOBILE RESPONSIVE */
 
 @media(max-width: 800px) {
   .hero-content {
@@ -412,9 +445,11 @@ footer {
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
   <div class="container nav-content">
-    <a href="#home" class="logo">KISHORE<span>.</span></a>
+    <a href="#home" class="logo">KISHORE.</a>
 
     <div class="nav-links">
       <a href="#home">Home</a>
@@ -427,14 +462,17 @@ footer {
   </div>
 </nav>
 
-<!-- HERO -->
+<!-- HERO SECTION -->
+
 <section class="hero" id="home">
   <div class="container hero-content">
 
     <div>
-      <span class="tag">AVAILABLE FOR DATA ANALYST OPPORTUNITIES</span>
+      <span class="tag">ASPIRING DATA ANALYST | 2027</span>
 
-      <h1>Hi, I'm <span class="gradient-text">Kishore S</span></h1>
+      <h1>
+        Hi, I'm <span class="gradient-text">Kishore S</span>
+      </h1>
 
       <h2>Aspiring Data Analyst</h2>
 
@@ -442,31 +480,43 @@ footer {
         I am a final-year B.E. Computer Science and Engineering student
         passionate about transforming raw data into meaningful insights.
         I work with Python, SQL, Excel and Power BI to explore data,
-        build dashboards and solve business problems.
+        build dashboards and understand business problems.
       </p>
 
       <div class="buttons">
-        <a href="#projects" class="btn btn-primary">Explore My Projects</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
+        <a href="#projects" class="btn btn-primary">
+          Explore My Projects
+        </a>
+
+        <a href="#contact" class="btn btn-outline">
+          Contact Me
+        </a>
       </div>
     </div>
 
     <div class="photo-wrap">
-      <img src="profile.webp" alt="Kishore S" class="profile-photo">
+      <img
+        src="./profile.webp"
+        alt="Kishore S - Data Analyst"
+        class="profile-photo"
+      >
     </div>
 
   </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ABOUT SECTION -->
+
 <section id="about">
   <div class="container reveal">
+
     <div class="section-title">
       <h2>About <span class="gradient-text">Me</span></h2>
       <p>Get to know me</p>
     </div>
 
     <div class="about-box">
+
       <p>
         Hello! I'm Kishore S, a final-year B.E. Computer Science and
         Engineering student at RVS School of Engineering and Technology.
@@ -480,21 +530,23 @@ footer {
       </p>
 
       <p>
-        My goal is to begin my career as a Data Analyst, continuously
-        improve my analytical skills and contribute to data-driven
-        business decisions.
+        My goal is to begin my career as a Data Analyst, improve my
+        analytical skills and contribute to data-driven business decisions.
       </p>
 
       <p><strong>Education:</strong> B.E. Computer Science and Engineering</p>
-      <p><strong>Graduation:</strong> 2027</p>
+      <p><strong>Graduation Year:</strong> 2027</p>
       <p><strong>CGPA:</strong> 8.7</p>
+
     </div>
   </div>
 </section>
 
-<!-- SKILLS -->
+<!-- SKILLS SECTION -->
+
 <section id="skills">
   <div class="container reveal">
+
     <div class="section-title">
       <h2>Technical <span class="gradient-text">Skills</span></h2>
       <p>Tools and technologies I work with</p>
@@ -536,7 +588,8 @@ footer {
   </div>
 </section>
 
-<!-- PROJECTS -->
+<!-- PROJECTS SECTION -->
+
 <section id="projects">
   <div class="container reveal">
 
@@ -549,63 +602,174 @@ footer {
 
       <div class="project-card">
         <h3>01. Superstore Sales Analysis</h3>
-        <p><strong>Problem:</strong> Understand sales and profit performance across products, customers and regions.</p>
-        <p><strong>Built:</strong> Analyzed 9,994 records and identified sales and profitability patterns.</p>
-        <p><strong>Result:</strong> Total sales of $2.29M and profit of $286.4K.</p>
+
+        <p>
+          <strong>Problem:</strong>
+          Understand sales and profit performance across products,
+          customers and regions.
+        </p>
+
+        <p>
+          <strong>Built:</strong>
+          Analyzed 9,994 records and explored sales and profitability patterns.
+        </p>
+
+        <p>
+          <strong>Result:</strong>
+          Total sales of $2.29M and profit of $286.4K.
+        </p>
+
         <div class="tech">Python | Pandas | Excel | Data Visualization</div>
-        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+
+        <a class="project-link"
+           href="https://github.com/kishoremayandi2005-droid"
+           target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
       </div>
 
       <div class="project-card">
         <h3>02. E-Commerce Sales Analysis</h3>
-        <p><strong>Problem:</strong> Understand online retail sales, revenue and customer patterns.</p>
-        <p><strong>Built:</strong> Analyzed transaction data and explored customer and product performance.</p>
-        <p><strong>Result:</strong> Identified approximately £9.75M in revenue.</p>
+
+        <p>
+          <strong>Problem:</strong>
+          Understand online retail sales, revenue and customer patterns.
+        </p>
+
+        <p>
+          <strong>Built:</strong>
+          Analyzed transaction data and explored customer and product performance.
+        </p>
+
+        <p>
+          <strong>Result:</strong>
+          Identified approximately £9.75M in revenue.
+        </p>
+
         <div class="tech">Python | Pandas | Data Analysis</div>
-        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+
+        <a class="project-link"
+           href="https://github.com/kishoremayandi2005-droid"
+           target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
       </div>
 
       <div class="project-card">
         <h3>03. Telecom Customer Churn Analysis</h3>
-        <p><strong>Problem:</strong> Understand customer churn and identify customer retention patterns.</p>
-        <p><strong>Built:</strong> Analyzed 7,043 customer records and explored churn indicators.</p>
-        <p><strong>Result:</strong> Observed a churn rate of 26.54%.</p>
+
+        <p>
+          <strong>Problem:</strong>
+          Understand customer churn and identify retention patterns.
+        </p>
+
+        <p>
+          <strong>Built:</strong>
+          Analyzed 7,043 customer records and explored churn indicators.
+        </p>
+
+        <p>
+          <strong>Result:</strong>
+          Observed a churn rate of 26.54%.
+        </p>
+
         <div class="tech">Python | Pandas | Data Visualization</div>
-        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+
+        <a class="project-link"
+           href="https://github.com/kishoremayandi2005-droid"
+           target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
       </div>
 
       <div class="project-card">
         <h3>04. Netflix Data Analysis</h3>
-        <p><strong>Problem:</strong> Explore the Netflix content catalogue and its characteristics.</p>
-        <p><strong>Built:</strong> Analyzed 8,807 records and examined content trends and missing values.</p>
-        <p><strong>Result:</strong> Identified content distribution patterns and data quality issues.</p>
+
+        <p>
+          <strong>Problem:</strong>
+          Explore the Netflix content catalogue and its characteristics.
+        </p>
+
+        <p>
+          <strong>Built:</strong>
+          Analyzed 8,807 records and examined content trends and missing values.
+        </p>
+
+        <p>
+          <strong>Result:</strong>
+          Identified content distribution patterns and data quality issues.
+        </p>
+
         <div class="tech">Python | Pandas | EDA</div>
-        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+
+        <a class="project-link"
+           href="https://github.com/kishoremayandi2005-droid"
+           target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
       </div>
 
       <div class="project-card">
         <h3>05. Financial Statement Variance Analysis</h3>
-        <p><strong>Problem:</strong> Understand financial performance using business data.</p>
-        <p><strong>Built:</strong> Analyzed financial metrics including sales, profit, discounts and cost of goods sold.</p>
-        <p><strong>Result:</strong> Created a structured financial analysis project.</p>
+
+        <p>
+          <strong>Problem:</strong>
+          Understand financial performance using business data.
+        </p>
+
+        <p>
+          <strong>Built:</strong>
+          Analyzed financial metrics including sales, profit, discounts
+          and cost of goods sold.
+        </p>
+
+        <p>
+          <strong>Result:</strong>
+          Created a structured financial analysis project.
+        </p>
+
         <div class="tech">Power BI | Excel | Data Analysis</div>
-        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+
+        <a class="project-link"
+           href="https://github.com/kishoremayandi2005-droid"
+           target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
       </div>
 
       <div class="project-card">
         <h3>06. HR Analytics Dashboard</h3>
-        <p><strong>Problem:</strong> Make employee-related information easier to understand.</p>
-        <p><strong>Built:</strong> Created an interactive dashboard with KPI cards and DAX measures.</p>
-        <p><strong>Result:</strong> Presented HR metrics through data visualization.</p>
+
+        <p>
+          <strong>Problem:</strong>
+          Make employee-related information easier to understand.
+        </p>
+
+        <p>
+          <strong>Built:</strong>
+          Created a dashboard with KPI cards and DAX measures.
+        </p>
+
+        <p>
+          <strong>Result:</strong>
+          Presented HR metrics through data visualization.
+        </p>
+
         <div class="tech">Power BI | DAX | Data Visualization</div>
-        <a class="project-link" href="https://github.com/kishoremayandi2005-droid" target="_blank">GitHub Profile →</a>
+
+        <a class="project-link"
+           href="https://github.com/kishoremayandi2005-droid"
+           target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- CERTIFICATES -->
+<!-- CERTIFICATES SECTION -->
+
 <section id="certificates">
   <div class="container reveal">
 
@@ -650,11 +814,13 @@ footer {
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT SECTION -->
+
 <section id="contact">
   <div class="container reveal">
 
     <div class="contact-box">
+
       <h2>Let's <span class="gradient-text">Connect!</span></h2>
 
       <p>
@@ -663,23 +829,33 @@ footer {
       </p>
 
       <div class="social-links">
+
         <a class="btn btn-primary"
            href="https://www.linkedin.com/in/kishore-s-249879356/"
-           target="_blank">LinkedIn</a>
+           target="_blank" rel="noopener">
+          LinkedIn
+        </a>
 
         <a class="btn btn-outline"
            href="https://github.com/kishoremayandi2005-droid"
-           target="_blank">GitHub</a>
+           target="_blank" rel="noopener">
+          GitHub
+        </a>
+
       </div>
     </div>
 
   </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
   <p>© 2026 Kishore S | Data Analyst Portfolio</p>
   <p>Designed with passion for Data Analytics</p>
 </footer>
+
+<!-- SCROLL ANIMATION -->
 
 <script>
 const observer = new IntersectionObserver((entries) => {
@@ -688,7 +864,9 @@ const observer = new IntersectionObserver((entries) => {
       entry.target.classList.add('show');
     }
   });
-}, { threshold: 0.12 });
+}, {
+  threshold: 0.12
+});
 
 document.querySelectorAll('.reveal').forEach(element => {
   observer.observe(element);
